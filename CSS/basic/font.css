@@ -1,0 +1,30 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@100..400&display=swap');
+
+@font-face {
+    font-family: my-font;
+    src: url('../fonts/PlaywriteIE-Thin.ttf');
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    font-family: my-font;
+}
+h1{
+    font-family: my-font;
+} */
+
+@font-face {
+    font-family: my-font;
+    src: url(../assets/Playwrite_IE/PlaywriteIE-VariableFont_wght.ttf);
+}
+
+h1 {
+    font-family: my-font;
+}
+
+p {
+    font-family: my-font;
+    font-size: 20px;
+}

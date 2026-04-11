@@ -1,0 +1,118 @@
+/* Link states */
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: green;
+}
+
+/* Input focus */
+input:focus {
+    background-color: lightyellow;
+    border: 2px solid blue;
+}
+
+/* Button interaction */
+button:hover {
+    background-color: orange;
+}
+
+button:active {
+    background-color: green;
+    color: white;
+}
+
+/* Section interaction */
+section {
+    padding: 20px;
+    border: 2px solid black;
+    width: 300px;
+}
+
+section:hover {
+    background-color: lightblue;
+}
+
+section:active {
+    background-color: lightgreen;
+}
+
+/* First element inside main */
+#main-container > :first-child {
+    font-weight: bold;
+    color: darkblue;
+    background-color: lightpink;
+}
+
+#main-container h1:nth-child(2) {
+    font-style: italic;
+    color: darkred;
+    background-color: lightgray;
+}
+
+#main-container h1:nth-child(4) {
+    text-decoration: underline;
+    color: darkgreen;
+    background-color: lightyellow;
+}
+
+/* Pseudo elements */
+#elementPara::after {
+    content: " - After Text";
+    font-size: 18px;
+    color: darkorange;
+    background-color: lightcyan;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+#elementPara::before {
+    content: "Before Text - ";
+    font-size: 18px;
+    color: green;
+    background-color: lightcyan;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+ul li::marker {
+    font-size: 18px;
+    color: rgb(128, 68, 0);
+    background-color: lightcyan;
+    padding: 5px;
+    border: 1px solid rgb(173, 50, 50);
+}
+
+#elementPara::selection {
+    font-size: 18px;
+    color: white;
+    background-color: darkblue;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+a[target]{
+    background-color: blueviolet;
+}
+
+div[title]{
+    background-color: yellowgreen;
+}
+
+#units{
+    font-size: 40px;
+}
+
+#units p{
+    font-size: 2em;
+}
+

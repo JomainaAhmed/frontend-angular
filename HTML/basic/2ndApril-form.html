@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form in HTML</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+
+    <form action="/server-url" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required placeholder="enter your name">
+        <br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required placeholder="enter your email">
+        <br><br>
+
+
+        <label for="gender">Gender:</label><br>
+        <input type ="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type ="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <label for ="checkbox">Subscribe to newsletter:</label>
+        <input type ="checkbox" id="checkbox" name="checkbox" value="subscribe">
+        <br><br>
+
+        <label for="checkbox">Skills:</label><br>
+        <input type ="checkbox" id="java" name="skills" value="java">
+        <label for="java">Java</label>
+        <input type ="checkbox" id="python" name="skills" value="python">
+        <label for="python">Python</label>
+        <input type ="checkbox" id="cpp" name="skills" value="cpp">
+        <label for="cpp">C++</label>
+        <br><br>
+
+        <label for="country">Select your country:</label>
+        <br>
+        <select name="country" id="country" name="country"> <!-- Select your country - select is used for dropdown -->
+            <option selected disabled>Select</option> <!-- Default option select shows but is not selectable -->
+            <optgroup label="Asia"> <!-- optgroup is used to group related options -->
+            <option value="bang">Bangladesh</option> <!-- Option for Bangladesh -->
+            <option value="ind">India</option> <!-- Option for India -->
+            <option value="pak">Pakistan</option> <!-- Option for Pakistan -->
+            <option value="bhu">Bhutan</option> <!-- Option for Bhutan -->
+            </optgroup>
+            <optgroup label="Europe"> <!-- label is used to provide a heading for the group -->
+            <option value="fin">Finland</option> <!-- Option for Finlan -->
+            <option value="ger">Germany</option> <!-- Option for Germany -->
+            <option value="aut">Austria</option> <!-- Option for Austria -->
+            <option value="swi">Switzerland</option> <!-- Option for Switzerland -->
+            </optgroup>
+        </select>
+        <br><br>
+
+        <label for="mob">Month of birth:</label><br>
+        <select name="mob" id="mob" name="mob">
+            <option selected disabled>Select month</option>
+            <option value="jan">January</option>
+            <option value="feb">February</option>
+            <option value="mar">March</option>
+            <option value="apr">April</option>
+            <option value="may">May</option>
+            <option value="jun">June</option>
+            <option value="jul">July</option>
+            <option value="aug">August</option>
+            <option value="sep">September</option>
+            <option value="oct">October</option>
+            <option value="nov">November</option>
+            <option value="dec">December</option>
+        </select>
+        <br><br>
+
+        <label for="age">Enter your age:</label>
+        <br>
+        <input type="number" id="age" name="age" min="1" max="100">
+        <br><br>
+
+        <label for="date">Select your dob:</label>
+        <br>
+        <input type="date" id="date" name="date">
+        <br><br>
+
+        <label for="time">Select time:</label>
+        <br>
+        <input type="time" id="time" name="time">
+        <br><br>
+
+        <label for="tel">Mobile number:</label>
+        <br>
+        <input type="tel" id="tel" name="tel" maxlength="10" minlength="10" pattern="[0-9]{10}" placeholder="enter your mobile number">
+        <br><br>
+
+        <input type="range" id="range" name="range" min="0" max="100">
+        <br><br>
+
+        <label for="url">Enter your website URL:</label>
+        <br>
+        <input type="url" id="url" name="url">
+        <br><br>
+
+        <label for="file">Upload your resume:</label>
+        <input type="file" accept=".pdf" id="file" name="file">
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required placeholder="enter your password"><br>
+        <br>
+        
+        <label for="message">Feedback:</label><br>
+        <textarea id="message" name="message" placeholder="give your valuable feedback"></textarea><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        </fieldset>
+        <!-- Radio buttons -->
+        <!-- checkbox -->
+        <!-- time -->
+        <!-- date -->
+    </form>
+</body>
+</html>

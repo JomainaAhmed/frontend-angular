@@ -1,0 +1,20 @@
+.box1{
+    background-color: slategrey;
+    display: flex;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+}
+
+.box1{ grid-area: one; }
+.box2{ grid-area: two; }
+.item3{ grid-area: three; }
+.item4{ grid-area: four; }
+.item5{ grid-area: five; }
+.item6{ grid-area: six; }
+.item7{ grid-area: seven; }
+.item8{ grid-area: eight; }

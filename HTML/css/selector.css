@@ -1,0 +1,48 @@
+summary{
+    color: rgb(255, 255, 255);
+}
+
+#head{
+    color:rgb(169, 210, 129);
+    background-color: rgb(60, 60, 216);
+}
+
+.para{
+    color: rgb(121, 236, 236);
+    background-color: blueviolet;
+}
+
+summary{
+    background-color: rgb(219, 176, 97);
+}
+
+#head, .para, summary{
+    font-size: 30px;
+    padding: 20px;
+}
+
+/* 1. Universal Selector */
+* {
+    margin: 10px;
+    font-family: Arial;
+}
+
+/* 2. Element Selector */
+p {
+    color: blue;
+}
+
+/* 3. Class Selector */
+.text {
+    color: red;
+}
+
+/* 4. ID Selector */
+#main {
+    color: green;
+}
+
+/* 5. Grouping Selector */
+h1, h2, p {
+    text-align: center;
+}

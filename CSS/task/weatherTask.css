@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b0f2f;
+    color: white;
+}
+
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.units {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #1c214f;
+    color: white;
+}
+
+
+.title {
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #5a6cff;
+    color: white;
+}
+
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+
+.weather-card {
+    background: linear-gradient(135deg, #5a6cff, #7f8cff);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.temp {
+    font-size: 40px;
+}
+
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.info {
+    background: #1c214f;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.info span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.daily {
+    margin-top: 10px;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px; /* slightly bigger gap like UI */
+    margin-top: 10px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.day {
+    background: #1c214f;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    height: 110px;   
+    padding: 10px;
+}
+
+.icon {
+    font-size: 22px;
+}
+
+.right {
+    background: #1c214f;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.hour-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.hour-header select {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    background: #2a2f5c;
+    color: white;
+}
+
+.hour {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2a2f5c;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 10px;
+}

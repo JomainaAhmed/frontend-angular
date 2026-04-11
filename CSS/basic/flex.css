@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+ height: 80vh;
+ width: 70vw;
+display: flex;
+justify-content: center;
+border: 2px solid blueviolet;
+margin: 100px auto;
+align-items: center; 
+flex-wrap: nowrap;
+/* flex-direction: column; */
+gap: 2px;
+align-content: center;
+}
+
+section{
+    width: 15%;
+    height: 15%;
+    color: crimson;
+    border: 2px solid burlywood;
+}
+
+/* .box2{
+    flex-shrink: 1;
+}
+
+.box3{
+    flex-shrink: 2;
+} */
+
+/* .box4{
+    flex-shrink: 3;
+} */
+
+.box6{
+    order: 1;
+}
+.box5{
+    order: 2;
+}
+.box4{
+    order: 3;
+}
+.box3{
+    order: 4;
+}
+.box2{
+    order: 5;
+}
+.box1{
+    order: 6;
+}

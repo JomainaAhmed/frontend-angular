@@ -1,0 +1,26 @@
+/* 1. Descendant Selector */
+div p {
+    color: blue;
+}
+
+/* 2. Child Selector */
+div > p {
+    background-color: lightgray;
+}
+
+/* 3. Child chain (div > p > i) */
+div > p > i {
+    color: red;
+    font-size: 20px;
+}
+
+/* 4. Adjacent Sibling */
+h1 + p {
+    color: green;
+}
+
+/* 5. General Sibling */
+h1 ~ p {
+    font-weight: bold;
+    color: purple;
+}

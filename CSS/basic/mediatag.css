@@ -1,0 +1,51 @@
+/* main{
+    height: 50vh;
+    width: 20vh;
+    border: 2px solid slategrey;
+    background-color: lightseagreen;
+    margin: auto;
+}
+
+/* mobile device
+@media(max-width: 300px) and (min-width: 300px){
+    main{
+        background-color: palevioletred;
+    }
+}  */
+
+
+main{
+    height: 250px;
+    width: 500px;
+    border: 2px solid blueviolet;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: beige;
+
+}
+
+section{
+    height: 20%;
+    width: 30%;
+    border: inherit;
+    background-color: aquamarine;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (min-width: 300px) and (max-width: 500px){
+    main{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container{
+        width: 60%;
+        height: 20%;
+    }
+}
+

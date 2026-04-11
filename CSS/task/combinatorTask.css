@@ -1,0 +1,34 @@
+h1 {
+    font-size: 40px;
+    font-family: serif;
+}
+
+ul:first-of-type > li {
+    font-size: 20px;
+    color: goldenrod;
+}
+
+ul:first-of-type ul li {
+    font-size: 20px;
+    color: black;
+}
+
+ul:first-of-type > li:last-child {
+    font-size: 20px;
+    color: turquoise;
+}
+
+h1:nth-of-type(2) + ul li {
+    font-size: 20px;
+    color: goldenrod;
+}
+
+h1:nth-of-type(3) + ul > li {
+    font-size: 20px;
+    color: green;
+}
+
+h1:nth-of-type(3) + ul ul li {
+    font-size: 20px;
+    color: brown;
+}
