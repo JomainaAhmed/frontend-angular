@@ -1,0 +1,155 @@
+.advanced-tasks-container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+
+.task-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.task-section:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  color: #2980b9;
+  border-left: 4px solid #2980b9;
+  padding-left: 10px;
+  margin-top: 0;
+}
+
+.demo-p {
+  padding: 1rem;
+  background: #ecf0f1;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.demo-p.alternate {
+  background: #fdf2f2;
+  border-left-color: #e74c3c;
+}
+
+.badge {
+  background: #3498db;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+.pass-box {
+  background: #d4edda;
+  color: #155724;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.fail-box {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.user-card {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.status-active {
+  border-left: 6px solid #2ecc71;
+  background: #f9fffb;
+}
+
+.status-inactive {
+  border-left: 6px solid #95a5a6;
+  background: #f8f9fa;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+}
+
+.product-item:last-child {
+  border-bottom: none;
+}
+
+.role-controls {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.panel {
+  padding: 1.5rem;
+  border-radius: 8px;
+  color: white;
+}
+
+.panel.admin { background: #2c3e50; }
+.panel.user { background: #27ae60; }
+.panel.guest { background: #7f8c8d; }
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-style: italic;
+}
+
+.empty-block {
+  padding: 1rem;
+  background: #fff3cd;
+  border: 1px dashed #ffeeba;
+  border-radius: 8px;
+}

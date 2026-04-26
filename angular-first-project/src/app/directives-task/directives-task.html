@@ -1,0 +1,18 @@
+<p>directives-task works!</p>
+
+<h2>User Card List</h2>
+
+<div *ngFor="let user of users"
+     [ngClass]="{
+       activeUser: user.status === 'active',
+       inactiveUser: user.status === 'inactive',
+       sleepyUser: user.status === 'sleepy',
+       eatingUser: user.status === 'eating'
+     }"
+     class="card">
+
+  <h3>{{ user.name }}</h3>
+  <p>Age: {{ user.age }}</p>
+  <p>Status: {{ user.status }}</p>
+
+</div>

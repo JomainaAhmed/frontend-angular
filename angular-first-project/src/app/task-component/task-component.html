@@ -1,0 +1,15 @@
+<p>task-component works!</p>
+<div class="player">
+  <h2>Audio Player</h2>
+
+  <audio #audioRef [src]="audioList[currentIndex]"></audio>
+
+  <div class="controls">
+    <button (click)="prev(audioRef)">Previous</button>
+    <button (click)="toggle(audioRef)">
+      {{ isPlaying ? 'Pause' : 'Play' }}
+    </button>
+    <button (click)="next(audioRef)">Next</button>
+  </div>
+</div>
+

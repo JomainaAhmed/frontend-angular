@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+h1 {
+  @apply text-center text-slate-700 font-bold mt-2 text-xl;
+}
+
+form {
+  @apply border border-gray-900 font-medium mt-4 p-4 rounded-lg w-96 mx-auto;
+}
+
+section {
+  @apply mb-3;
+}
+
+label {
+  @apply block mb-1;
+}
+
+input {
+  @apply border border-gray-700 rounded px-2 py-1 mt-1 w-full;
+}
+
+.gender-group {
+  @apply flex items-center gap-2;
+}
+
+.skill-group {
+  @apply flex items-center gap-2;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  @apply w-auto;
+}
+
+.country {
+  @apply flex;
+}
+
+select {
+  @apply border border-gray-700 rounded px-2 py-1 w-full;
+}
+
+button {
+  @apply px-4 py-2 mt-3 rounded text-white;
+
+}
+
+.submit {
+  @apply bg-blue-500 hover:bg-blue-600;
+}
+
+.reset {
+  @apply bg-gray-500 hover:bg-gray-600 ml-2;
+}
+
+button:disabled{
+  @apply bg-emerald-950;
+}

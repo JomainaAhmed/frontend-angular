@@ -1,0 +1,17 @@
+.box{
+    width: 200px;
+    height: 200px;
+    background: #4CAF50;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.box:hover {
+    opacity: 0;
+    display: none;
+}
+

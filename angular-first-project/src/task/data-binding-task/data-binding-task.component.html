@@ -1,0 +1,26 @@
+<div class="task-container">
+  <!-- 1. Interpolation -->
+  <h1>{{ title }}</h1>
+
+  <!-- 2. Property Binding -->
+  <label for="task-input">Input Field (Disabled if isActive is false):</label>
+  <input id="task-input" type="text" [disabled]="!isActive" placeholder="Type here...">
+
+  <!-- 3. Event Binding -->
+  <button (click)="handleClick()">Call handleClick()</button>
+
+  <!-- 4. Class Binding -->
+  <div [class.active]="isActive">
+    This div has a dynamic "active" class. (Current isActive: {{ isActive }})
+  </div>
+
+  <!-- 5. Style Binding -->
+  <p [style.color]="isError ? 'red' : 'black'">
+    This text color changes based on isError. (Current isError: {{ isError }})
+  </p>
+
+  <hr>
+  <h3>Test Controls</h3>
+  <button (click)="toggleActive()">Toggle isActive</button>
+  <button (click)="toggleError()">Toggle isError</button>
+</div>

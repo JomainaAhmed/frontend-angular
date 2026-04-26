@@ -1,0 +1,75 @@
+<h1>Registration Form</h1>
+
+<form [formGroup]="form" (ngSubmit)="handleForm(form)">
+
+  <section>
+    <label>Enter Name:</label>
+    <input type="text" formControlName="name">
+  </section>
+
+  @if (form.get('name')?.touched && form.get('name')?.errors?.['required']) {
+    <small>Name is mandatory</small>
+  }
+
+  @if (form.get('name')?.errors?.['username']) {
+    <small>Username is not allowed</small>
+  }
+
+  <section>
+    <label>Enter Email:</label>
+    <input type="email" formControlName="email">
+  </section>
+
+  @if (form.get('email')?.touched && form.get('email')?.errors?.['required']) {
+    <small>Email is mandatory</small>
+  }
+
+  @if (form.get('email')?.errors?.['email']) {
+    <small>Invalid email</small>
+  }
+
+  <section>
+    <label>Enter Password:</label>
+    <input type="password" formControlName="password">
+  </section>
+
+  @if (form.get('password')?.touched && form.get('password')?.errors?.['minlength']) {
+    <small>Minimum 5 characters required</small>
+  }
+
+  @if (form.get('password')?.errors?.['pattern']) {
+    <small>Password must contain at least one lowercase letter, one uppercase letter, and one digit</small>
+  }
+
+  <p>Select your gender:</p>
+  <section class="gender-group">
+    <input type="radio" value="male" formControlName="gender"> Male
+    <input type="radio" value="female" formControlName="gender"> Female
+    <input type="radio" value="other" formControlName="gender"> Other
+  </section>
+
+  @if (form.get('gender')?.touched && form.get('gender')?.errors?.['required']) {
+    <small>Gender is mandatory</small>
+  }
+
+  <p>Select your country:</p>
+  <section class="country" id="country">
+    <select formControlName="country">
+      <!-- <option value="">Select country</option> -->
+      @for (data of country; track data.countryCode) {
+        <option [value]="data.countryName">{{ data.countryName }}</option>
+      }
+    </select>
+  </section>
+
+  <p>Select your skill:</p>
+  <div formGroupName="skills" class="skill-group">
+    <label><input type="checkbox" value="java" (change)="handleChange($event)"> Java</label>
+    <label><input type="checkbox" value="css" (change)="handleChange($event)"> CSS</label>
+    <label><input type="checkbox" value="html" (change)="handleChange($event)"> HTML</label>
+  </div>
+
+  <button class="submit" [disabled]="form.invalid">Submit</button>
+  <button type="reset" class="reset">Reset</button>
+
+</form>

@@ -1,0 +1,41 @@
+const person = {
+  firstName: "Jomaina",
+  lastName: "Ahmed",
+  age: 23
+};
+
+let {firstName, lastName} = person;
+
+type Student {
+name:string;
+age:number;
+roll:number
+}
+
+let student1: Student{
+name = "Jomaina",
+age = 22,
+roll = 12216474
+}
+
+
+let func = (a,b) => {
+return a*b;
+}
+
+func(12,13);
+
+
+class Student {
+  name: string;
+  age: number;
+
+  constructor(name: string, age: number) {
+    this.name = name;
+    this.age = age;
+  }
+}
+
+Student ("Jomaina", );
+
+

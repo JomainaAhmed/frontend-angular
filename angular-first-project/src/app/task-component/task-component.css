@@ -1,0 +1,9 @@
+.player {
+  text-align: center;
+  margin: 20px;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 8px 12px;
+}

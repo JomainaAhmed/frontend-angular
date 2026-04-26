@@ -1,0 +1,25 @@
+.card {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.activeUser {
+  border: 2px solid green;
+  background-color: #e6ffe6;
+}
+
+.inactiveUser {
+  border: 2px solid gray;
+  background-color: #f2f2f2;
+}
+
+.sleepyUser {
+  border: 2px solid red;
+  background-color: #e6ffe1;
+}
+
+.eatingUser {
+  border: 2px solid yellow;
+  background-color: #e6ffe6;
+}

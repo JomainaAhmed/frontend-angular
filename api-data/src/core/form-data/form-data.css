@@ -1,0 +1,61 @@
+.product-form {
+  max-width: 520px;
+  margin: 1rem auto;
+  padding: 1.2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-row label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+.form-row input {
+  width: 100%;
+  min-height: 2.35rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #c3c3c3;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #222222;
+  box-sizing: border-box;
+}
+
+.product-form input:focus {
+  border-color: #6a9df7;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(106, 157, 247, 0.15);
+}
+
+.submit-button {
+  width: fit-content;
+  align-self: flex-start;
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  background: #2d72d9;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #1f5bb5;
+}
+
+.submit-button:active {
+  transform: translateY(1px);
+}

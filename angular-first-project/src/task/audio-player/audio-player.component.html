@@ -1,0 +1,23 @@
+<div class="audio-player-container">
+  <h3>Audio Player</h3>
+  <div class="current-track">
+    <p>Playing: <strong>{{ currentTrack.title }}</strong></p>
+    <audio #audioPlayer [src]="currentTrack.url"></audio>
+  </div>
+
+  <div class="controls">
+    <button (click)="prevTrack()">Previous</button>
+    <button (click)="togglePlay()">
+      {{ isPlaying ? 'Pause' : 'Play' }}
+    </button>
+    <button (click)="nextTrack()">Next</button>
+  </div>
+
+  <ul class="playlist">
+    <li *ngFor="let track of playlist; let i = index" 
+        [class.active]="i === currentIndex"
+        (click)="selectTrack(i)">
+      {{ track.title }}
+    </li>
+  </ul>
+</div>

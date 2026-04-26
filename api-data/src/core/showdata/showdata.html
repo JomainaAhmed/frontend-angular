@@ -1,0 +1,22 @@
+<!-- <div style="margin-bottom: 20px; padding: 10px; background: #f4f4f4; border-radius: 8px;">
+  <button (click)="postData()">POST</button>
+</div> -->
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Title</th>
+      <th>Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (data of getData(); track data.id) {
+    <tr>
+      <td>{{ data.id }}</td>
+      <td>{{ data.title }}</td>
+      <td>{{ data.price }}</td>
+    </tr>
+    }
+  </tbody>
+</table>

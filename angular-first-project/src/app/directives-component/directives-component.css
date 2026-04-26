@@ -1,0 +1,32 @@
+.paraClass{
+    background-color: aquamarine;
+    padding: 8px;
+
+}
+
+.SecondClass{
+    background-color: yellow;
+}
+
+.paraClass1 { color: red; }
+
+/* active */
+.class1 {
+    color: black;
+    background-color:crimson
+}
+
+/* disabled */
+.class2 {
+    font-size: 18px;
+    color: brown;
+    background-color: blanchedalmond;
+}
+
+.failed{
+    
+}
+
+.table{
+    border: 2px solid black;
+}

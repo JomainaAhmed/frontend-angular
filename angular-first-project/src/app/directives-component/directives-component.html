@@ -1,0 +1,118 @@
+<p>directives-component works!</p>
+<p [ngClass]="'paraClass'">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure beatae quasi, possimus, eaque illo culpa assumenda illum deserunt aperiam placeat aliquam ipsum doloremque molestiae sequi odit nam, ad reiciendis asperiores.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci modi vel atque placeat reiciendis facere cupiditate, necessitatibus, corrupti rem deleniti libero id alias reprehenderit doloribus nesciunt hic veritatis possimus similique.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui saepe repudiandae nisi possimus officia hic debitis rem temporibus provident, reiciendis vero. In saepe porro omnis corporis quia, sint consectetur hic?
+</p>
+
+<main [ngClass]="className">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus officiis commodi explicabo possimus. Consectetur, aut similique asperiores obcaecati nostrum esse ducimus ipsam fugiat blanditiis, laudantium voluptatibus repudiandae unde possimus delectus?
+</main>
+
+<button (click)="toggleFunction()">toggleFunction</button>
+
+<!-- <h2>{{ LoggedIn ? 'Login Successful' : 'Login Failed'}}</h2> -->
+
+<p [ngClass]="['class1', 'class2']">Multi classes of Array</p>
+
+<div [ngClass]="{
+    class1:isActive,
+    class2:isDisabled,
+}">
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum quis id blanditiis earum modi maiores sed assumenda sit odit magnam iusto, nobis, corrupti recusandae eum expedita laudantium! Nesciunt, voluptatibus aliquam?</div>
+
+<section 
+[ngStyle]="{
+  color: 'red',
+  background: 'yellow',
+  padding: '8px'
+}">
+Lorem ipsum dolor sit amet consectetur adipisicing elit...
+</section>
+<hr>
+<h1>
+    structural directives
+</h1>
+
+<p *ngIf="isLogged; else loggedOut">UserLoggedIn</p>
+<button (click)="handlePara()">{{ isLogged ? "HidePara" : "ShowPara"}}</button>
+
+<ng-template #loggedOut>
+<p>logged out</p>
+</ng-template>
+
+<table class="table">
+  <tr>
+    <th>name</th>
+    <th>age</th>
+    <th>city</th>
+    <th>isMarried</th>
+  </tr>
+
+  <tr *ngFor="let data of userData">
+    <td>{{data.name}}</td>
+    <td>{{data.age}}</td>
+    <td>{{data.city}}</td>
+    <td>{{data.isMarried}}</td>
+  </tr>
+</table>
+
+<!-- <div [ngSwitch]="apiStatus">
+    <p *ngSwitchCase="'success'">data fetching is done</p>
+    <p *ngSwitchCase="'pending'">data fetching is done</p>
+    <p *ngSwitchCase="'error'">data fetching is done</p>
+    <p *ngSwitchCase="'notreachable'">data fetching is done</p>
+    <h1 *ngSwitchDefault>the response is not a valid response</h1>
+</div> -->
+
+@if (isLogged){
+    <p>this is one of the control flow statements</p>
+} @else {
+    <p>user is not logged in </p>
+}
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>age</th>
+        <th>city</th>
+        <th>isMarried</th>
+    </tr>
+
+@for (data of userData; track data.city){
+    <tr>
+        <td>{{ data.name }}</td>
+        <td>{{ data.age }}</td>
+        <td>{{ data.city }}</td>
+        <td>{{ data.isMarried }}</td>
+    </tr>
+}
+
+@empty{
+    <p>No data available</p>
+}
+
+@switch (apiStatus) {
+
+  @case ('success') {
+    <p>Data fetching is done using at the rate switch</p>
+  }
+
+  @case ('pending') {
+    <p>Data is loading</p>
+  }
+
+  @case ('error') {
+    <p>Something went wrong</p>
+  }
+
+  @case ('notreachable') {
+    <p>Server not reachable</p>
+  }
+
+  @default {
+    <h1>The response is not valid</h1>
+  }
+
+}

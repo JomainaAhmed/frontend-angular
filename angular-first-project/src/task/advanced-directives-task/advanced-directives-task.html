@@ -1,0 +1,149 @@
+<div class="advanced-tasks-container">
+  <h1>Advanced Directives & Control Flow Task</h1>
+
+  <!-- 1. Show / Hide Paragraph -->
+  <section class="task-section">
+    <h2>1. Show / Hide Paragraph</h2>
+    <button (click)="toggleVisibility()">
+      {{ isVisible ? 'Hide' : 'Show' }} Paragraph
+    </button>
+    <div *ngIf="isVisible; else hiddenTemplate">
+      <p class="demo-p">This paragraph is toggled using *ngIf.</p>
+    </div>
+    <ng-template #hiddenTemplate>
+      <p class="demo-p alternate">The paragraph is currently hidden. This message is from ng-template.</p>
+    </ng-template>
+  </section>
+
+  <!-- 2. Dynamic List Rendering & 3. Empty List Handling -->
+  <section class="task-section">
+    <h2>2. Dynamic List & 3. Empty Handling</h2>
+    <h3>Fruits List (*ngFor)</h3>
+    <ul>
+      <li *ngFor="let fruit of fruits; let i = index; let first = first; let last = last">
+        {{ i + 1 }}. {{ fruit }} 
+        <span *ngIf="first" class="badge">FIRST</span>
+        <span *ngIf="last" class="badge">LAST</span>
+      </li>
+    </ul>
+
+    <h3>Empty List Check (*ngIf)</h3>
+    <div *ngIf="emptyData.length > 0; else noData">
+      <ul>
+        <li *ngFor="let item of emptyData">{{ item }}</li>
+      </ul>
+    </div>
+    <ng-template #noData>
+      <p class="error-text">No Data Available</p>
+    </ng-template>
+  </section>
+
+  <!-- 4. Conditional Styling (ngClass) -->
+  <section class="task-section">
+    <h2>4. Conditional Styling (ngClass)</h2>
+    <p>Marks: {{ marks }}</p>
+    <div [ngClass]="marks > 50 ? 'pass-box' : 'fail-box'">
+      Result: {{ marks > 50 ? 'PASS' : 'FAIL' }}
+    </div>
+    <input type="range" min="0" max="100" [(ngModel)]="marks">
+  </section>
+
+  <!-- 5. Inline Styling (ngStyle) -->
+  <section class="task-section">
+    <h2>5. Inline Styling (ngStyle)</h2>
+    <p [ngStyle]="{'font-size.px': dynamicFontSize}">
+      Dynamic Font Size: {{ dynamicFontSize }}px
+    </p>
+    <button (click)="increaseFontSize()">Increase</button>
+    <button (click)="decreaseFontSize()">Decrease</button>
+  </section>
+
+  <!-- 6. User Card List (ngClass) -->
+  <section class="task-section">
+    <h2>6. User Card List (ngClass)</h2>
+    <div class="user-grid">
+      <div *ngFor="let user of users" 
+           class="user-card" 
+           [ngClass]="user.status === 'active' ? 'status-active' : 'status-inactive'">
+        <h3>{{ user.name }}</h3>
+        <p>Age: {{ user.age }}</p>
+        <p>Status: <strong>{{ user.status }}</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. &#64;for with Product List & 13. &#64;empty -->
+  <section class="task-section">
+    <h2>12. Modern Control Flow (&#64;for) & 13. &#64;empty</h2>
+    <div class="product-list">
+      @for (product of products; track product.id) {
+        <div class="product-item">
+          <span>#{{ $index + 1 }}</span>
+          <strong>{{ product.name }}</strong> - ${{ product.price }}
+        </div>
+      } @empty {
+        <p>No products found.</p>
+      }
+    </div>
+
+    <h3>Test &#64;empty</h3>
+    @for (item of emptyData; track $index) {
+      <li>{{ item }}</li>
+    } @empty {
+      <p class="empty-block">This is the &#64;empty block triggered by an empty list.</p>
+    }
+  </section>
+
+  <!-- 14. Nested Control Flow -->
+  <section class="task-section">
+    <h2>14. Nested Control Flow (&#64;for inside &#64;if)</h2>
+    @if (users.length > 0) {
+      <div class="nested-demo">
+        <p>Users list exists, rendering items:</p>
+        <ul>
+          @for (user of users; track user.name) {
+            <li>{{ user.name }} ({{ user.age }})</li>
+          }
+        </ul>
+      </div>
+    } @else {
+      <p>No Users Found</p>
+    }
+  </section>
+
+  <!-- 15. &#64;switch Task -->
+  <section class="task-section">
+    <h2>15. Role-based UI (&#64;switch)</h2>
+    <div class="role-controls">
+      <button (click)="setRole('admin')">Admin</button>
+      <button (click)="setRole('user')">User</button>
+      <button (click)="setRole('guest')">Guest</button>
+    </div>
+
+    <div class="role-panel">
+      @switch (role) {
+        @case ('admin') {
+          <div class="panel admin">
+            <h3>Admin Panel</h3>
+            <p>Welcome, Administrator. You have full access.</p>
+          </div>
+        }
+        @case ('user') {
+          <div class="panel user">
+            <h3>User Dashboard</h3>
+            <p>Welcome back! Here is your personal activity.</p>
+          </div>
+        }
+        @case ('guest') {
+          <div class="panel guest">
+            <h3>Guest Access</h3>
+            <p>Please login to see more features.</p>
+          </div>
+        }
+        @default {
+          <p>Unknown role.</p>
+        }
+      }
+    </div>
+  </section>
+</div>

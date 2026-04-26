@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Lexend+Deca&display=swap');
+
+:host {
+  display: block;
+  font-family: 'Lexend Deca', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(0, 0%, 95%);
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 920px;
+  width: 100%;
+}
+
+.card-wrapper {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.card h1 {
+  font-family: 'Big Shoulders Display', cursive;
+  font-size: 40px;
+  text-transform: uppercase;
+  color: hsl(0, 0%, 95%);
+  margin: 35px 0 25px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 25px;
+  margin-bottom: 80px;
+  flex-grow: 1;
+}
+
+.card button {
+  width: fit-content;
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: 2px solid hsl(0, 0%, 95%);
+  background-color: hsl(0, 0%, 95%);
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.orange { background-color: hsl(31, 77%, 52%); }
+.teal { background-color: hsl(184, 100%, 22%); }
+.dark-teal { background-color: hsl(179, 100%, 13%); }
+
+.orange button { color: hsl(31, 77%, 52%); }
+.teal button { color: hsl(184, 100%, 22%); }
+.dark-teal button { color: hsl(179, 100%, 13%); }
+
+.card button:hover {
+  background-color: transparent;
+  color: hsl(0, 0%, 95%) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-wrapper {
+    flex-direction: column;
+  }
+  
+  .card p {
+    margin-bottom: 25px;
+  }
+}

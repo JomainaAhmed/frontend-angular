@@ -1,0 +1,111 @@
+<!-- <p>data-binding works!</p>
+<h1>{{username}}</h1>
+<h1>{{userContact}}</h1>
+<p>{{user.userDemo}}</p>
+<p>{{user.userCity}}</p>
+
+<img src="{{imagePath}}" alt="">  //with interpolation
+
+<img [src] = "imagePath" alt=""> dataBinding using propertyBinding 
+
+<h1 [hidden]="h1hiding">Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+    Cum, obcaecati numquam! Minima nihil, ullam illo amet molestiae aspernatur ipsum cumque error.
+     Quaerat minima eligendi nihil porro tempora officiis possimus laudantium!
+</h1>
+
+<h1>{{car.Brand}}</h1>
+<h1>{{car.Model}}</h1>
+<p>{{car.Price}}</p>
+
+<h2>{{ LoggedIn ? 'Login Successful' : 'Login Failed' }}</h2>
+<p [class]="className">This is a paragraph</p> -->
+
+<!-- <h1>{{userNameData}}</h1>
+<button (click)="clickHandle()">ShowUser</button> -->
+
+<!-- <h1>{{inputDataValue}}</h1> -->
+<!-- <input type="text" placeholder="enter your value" (input)="handleInput($event)">
+
+<h2>{{inputDataValue2}}</h2>
+<input type="text" placeholder="enter your city" (input)="handleInput($event)"> -->
+
+<!-- <input type="text" [value]="inputvalue" (input)="handleInput($event)"> -->
+<!-- 
+<h1>{{inputDataValue}}</h1>
+<input type="text" [(ngModel)]="inputDataValue" />
+
+<h1>{{textAreaVal}} </h1>
+<textarea [(ngModel)]="textAreaVal"></textarea> -->
+
+<!-- TWO WAY BINDING -->
+
+
+<!-- Input Binding -->
+<h1>{{ inputValue }}</h1>
+<input 
+  type="text" placeholder="Enter your value"  [(ngModel)]="inputValue"/>
+<br>
+
+<!-- Textarea Binding -->
+<h1>{{ textAreaVal }}</h1>
+<textarea [(ngModel)]="textAreaVal"></textarea>
+
+<!-- Interpolation -->
+<h1>{{ username }}</h1>
+<h1>{{ userContact }}</h1>
+<p>{{ user.userDemo }}</p>
+<p>{{ user.userCity }}</p>
+
+<!-- Property Binding -->
+<img [src]="imagePath" alt="image" width="200">
+
+<!-- Hidden Property -->
+<h1 [hidden]="h1hiding">
+  This heading is hidden
+</h1>
+
+<!-- Object Data -->
+<h1>{{ car.Brand }}</h1>
+<h1>{{ car.Model }}</h1>
+<p>{{ car.Price }}</p>
+
+<!-- Conditional -->
+<h2>{{ LoggedIn ? 'Login Successful' : 'Login Failed' }}</h2>
+
+<!-- Class Binding -->
+<p [class]="className">Styled paragraph</p>
+
+<!-- Event Binding -->
+<h1>{{ userNameData }}</h1>
+<button (click)="clickHandle()">Show User</button>
+
+<!-- Input Event Binding -->
+<h2>{{ inputDataValue }}</h2>
+<input
+  type="text"
+  placeholder="Enter value"
+  (input)="handleInput($event)"
+>
+
+<h2>{{ inputDataValue2 }}</h2>
+<input
+  type="text"
+  placeholder="Enter city"
+  (input)="handleInput2($event)"
+>
+
+<!-- TWO WAY BINDING -->
+<h1>{{ inputValue }}</h1>
+<input
+  type="text"
+  placeholder="Enter your value"
+  [(ngModel)]="inputValue"
+/>
+
+<h1>{{ textAreaVal }}</h1>
+<textarea [(ngModel)]="textAreaVal"></textarea>
+
+<h1>Counter: {{ count }}</h1>
+
+<button (click)="increment()">+</button>
+<button (click)="decrement()">-</button>
